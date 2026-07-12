@@ -1,0 +1,38 @@
+# Configuration templates or placeholder configs
+# (We allow tracking config/config.js since we replaced real credentials with placeholders)
+.env
+.env.local
+.env.*.local
+
+# Reports, logs, and screenshots
+reports/
+logs/
+screenshots/
+
+# Node modules
+node_modules/
+package-lock.json
+yarn.lock
+
+# Maven
+target/
+.m2/
+*.jar
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# System files
+Thumbs.db
+*.log
+*.tmp
+
+# Temporary
+temp/
+tmp/
+.temp/

@@ -1,0 +1,31 @@
+{
+  "name": "schoolbook-qa-automation",
+  "version": "1.0.0",
+  "description": "Level 1 QA Automation Testing Suite for SchoolBook Admin Dashboard",
+  "main": "qa-automation.js",
+  "scripts": {
+    "test": "node qa-automation.js",
+    "test:headless": "HEADLESS=true node qa-automation.js",
+    "test:debug": "HEADLESS=false node qa-automation.js",
+    "start": "node qa-automation.js",
+    "clean": "rm -rf reports logs screenshots"
+  },
+  "keywords": [
+    "qa",
+    "automation",
+    "testing",
+    "puppeteer",
+    "schoolbook",
+    "e2e"
+  ],
+  "author": "QA Team",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^21.0.0",
+    "nodemailer": "^6.9.0"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  }
+}
